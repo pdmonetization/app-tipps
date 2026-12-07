@@ -14,7 +14,7 @@ tags:
   - Beginner Guide
   - Cozy Games
   - Life Simulation
-featuredImage: /images/uploads/pexels-fatih-turan-63325184-12686999.jpg
+featuredImage: /images/uploads/pexels-zelch-30596303.jpg
 featuredImageAlt: ''
 rating: null
 correctionNote: ''
