@@ -1,18 +1,30 @@
 ---
-title: "Silver Palace Release Date, Platforms, Pre-Download & Launch Rewards"
-slug: "silver-palace-release-date-platforms-rewards"
-publishDate: "2026-12-07"
-updatedDate: "2026-12-07"
-author: "Andrew Wright"
-category: "News"
-categories: ["News"]
-tags: ["Silver Palace", "Elementa Games", "Android", "iOS", "PC Games", "PS5", "Game Release"]
-description: "Silver Palace launches December 14, 2026. Here are the confirmed platforms, December 11 pre-download date, registration details and launch rewards."
-seoTitle: "Silver Palace Release Date, Platforms & Launch Rewards"
-relatedSlugs: []
-canonicalUrl: ""
+title: Silver Palace Release Date, Platforms, Pre-Download & Launch Rewards
+slug: silver-palace-release-date-platforms-rewards
+description: Silver Palace launches December 14, 2026. Here are the confirmed platforms, December 11 pre-download date, registration details and launch rewards.
+publishDate: 2026-12-07
+updatedDate: 2026-12-07
+author: Andrew Wright
+category: News
+categories:
+  - News
+tags:
+  - Silver Palace
+  - Elementa Games
+  - Android
+  - iOS
+  - PC Games
+  - PS5
+  - Game Release
+featuredImage: /images/uploads/pexels-fatih-turan-63325184-12686999.jpg
+featuredImageAlt: ''
+rating: null
+correctionNote: ''
+seoTitle: Silver Palace Release Date, Platforms & Launch Rewards
+canonicalUrl: ''
 noindex: false
 draft: false
+relatedSlugs: []
 ---
 
 **Silver Palace launches globally on December 14, 2026 (UTC+8).** Elementa's open-world detective action RPG is coming to Android, iOS, PC and PlayStation 5. The publisher's December 5 launch preview also confirmed more than 100 free draws through newcomer rewards and a login event featuring the five-star character Cynthia II and her exclusive five-star Motive.
