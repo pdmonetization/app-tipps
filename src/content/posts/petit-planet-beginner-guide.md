@@ -1,18 +1,28 @@
 ---
-title: "Petit Planet Beginner Guide: What to Do First"
-slug: "petit-planet-beginner-guide"
-publishDate: "2026-12-07"
-updatedDate: "2026-12-07"
-author: "Andrew Wright"
-category: "Game Guide"
-categories: ["Game Guide"]
-tags: ["Petit Planet", "HoYoverse", "Beginner Guide", "Cozy Games", "Life Simulation"]
-description: "Starting Petit Planet? Learn what to do first, how to choose a server, unlock the Event Center, claim the launch code and make steady progress."
-seoTitle: "Petit Planet Beginner Guide: First Steps, Code & Rewards"
-relatedSlugs: []
-canonicalUrl: ""
+title: 'Petit Planet Beginner Guide: What to Do First'
+slug: petit-planet-beginner-guide
+description: Starting Petit Planet? Learn what to do first, how to choose a server, unlock the Event Center, claim the launch code and make steady progress.
+publishDate: 2026-12-07
+updatedDate: 2026-12-07
+author: Andrew Wright
+category: Game Guide
+categories:
+  - Game Guide
+tags:
+  - Petit Planet
+  - HoYoverse
+  - Beginner Guide
+  - Cozy Games
+  - Life Simulation
+featuredImage: /images/uploads/pexels-fatih-turan-63325184-12686999.jpg
+featuredImageAlt: ''
+rating: null
+correctionNote: ''
+seoTitle: 'Petit Planet Beginner Guide: First Steps, Code & Rewards'
+canonicalUrl: ''
 noindex: false
 draft: false
+relatedSlugs: []
 ---
 
 Petit Planet is a cozy life simulation game built around creating a small world of your own. You can grow and decorate your planet, take part in everyday activities, meet its Neighbors and travel beyond home into the Starsea. It is available on PC, Android and iOS, and its launch version has several limited-time rewards worth collecting early.
